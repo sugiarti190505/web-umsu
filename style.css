@@ -1,0 +1,63 @@
+:root {
+    --umsu-green: #006837;
+    --umsu-dark: #004d29;
+    --white: #ffffff;
+    --gray-bg: #f8f9fa;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', sans-serif; scroll-behavior: smooth; }
+body { transition: background 0.4s, color 0.4s; background: var(--white); color: #333; overflow-x: hidden; }
+
+/* --- DARK MODE TOTAL --- */
+body.dark-theme { background-color: #121212 !important; color: #eeeeee !important; }
+body.dark-theme nav, body.dark-theme .top-bar { background-color: #000000 !important; }
+body.dark-theme section, body.dark-theme footer { background-color: #1a1a1a !important; color: #eeeeee !important; }
+body.dark-theme .card, body.dark-theme .news-card { background-color: #252525 !important; border: 1px solid #333; color: white; }
+body.dark-theme .sec-title, body.dark-theme .rector-info h2 { color: #ffffff !important; }
+
+/* TOP BAR & NAV */
+.top-bar { background: var(--umsu-dark); color: white; padding: 10px 10%; font-size: 0.85rem; }
+nav { background: var(--umsu-green); padding: 15px 10%; position: sticky; top: 0; z-index: 1000; box-shadow: 0 4px 10px rgba(0,0,0,0.1); }
+.nav-container { display: flex; justify-content: space-between; align-items: center; }
+.logo-box { display: flex; align-items: center; gap: 12px; }
+.logo-circle { background: white; color: var(--umsu-green); width: 45px; height: 45px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: bold; }
+.logo-text .title { display: block; font-weight: bold; font-size: 0.95rem; color: white; }
+.logo-text .sub { font-size: 0.75rem; opacity: 0.9; color: white; }
+.nav-links { display: flex; list-style: none; gap: 20px; align-items: center; }
+.nav-links a { color: white; text-decoration: none; font-size: 0.9rem; }
+
+/* HERO (DIBERIKAN PADDING ATAS AGAR TIDAK TERTUTUP) */
+.hero { 
+    min-height: 85vh;
+    padding-top: 130px; 
+    padding-bottom: 70px;
+    background: linear-gradient(rgba(0, 104, 55, 0.75), rgba(0, 0, 0, 0.8)), 
+                url('https://api.umsu.ac.id/wp-content/uploads/2023/07/IMG_3993-1024x683.jpg') center/cover;
+    display: flex; align-items: center; justify-content: center; text-align: center; color: white;
+}
+.hero h1 { font-size: 3.5rem; margin: 20px 0; line-height: 1.2; font-weight: 800; }
+.description { max-width: 850px; margin: 0 auto 35px; font-size: 1.2rem; line-height: 1.6; }
+.btn-fill { background: white; color: var(--umsu-green); padding: 14px 28px; border-radius: 6px; text-decoration: none; font-weight: bold; }
+.btn-outline { border: 2px solid white; color: white; padding: 12px 26px; border-radius: 6px; text-decoration: none; margin-left: 15px; }
+
+/* STATS */
+.stats { display: flex; background: var(--umsu-dark); color: white; padding: 60px 10%; justify-content: space-around; flex-wrap: wrap; text-align: center; }
+.stat-card h2 { font-size: 2.8rem; margin-bottom: 5px; }
+
+/* RECTOR, PROGRAMS, NEWS */
+.rector, .programs, .news { padding: 90px 10%; text-align: center; transition: 0.3s; }
+.rector-container { display: flex; align-items: center; gap: 60px; flex-wrap: wrap; text-align: left; }
+.circle-border { width: 280px; height: 280px; border: 10px solid var(--umsu-green); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 5rem; }
+.sec-title { font-size: 2.5rem; margin-bottom: 10px; color: var(--umsu-dark); }
+.sub-title, .news-desc { margin-bottom: 40px; color: #666; }
+
+/* GRIDS */
+.card-grid, .news-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 35px; margin-top: 30px; }
+.card, .news-card { background: white; padding: 35px; border-radius: 20px; text-align: left; box-shadow: 0 8px 25px rgba(0,0,0,0.06); transition: 0.3s; }
+.news-img { height: 160px; background: #eee; border-radius: 12px; margin-bottom: 22px; display: flex; align-items: center; justify-content: center; font-size: 3.5rem; }
+
+/* FOOTER */
+footer { background: #f9f9f9; padding: 70px 10% 25px; color: #444; border-top: 1px solid #eee; }
+.footer-top { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 50px; border-bottom: 1px solid #ddd; padding-bottom: 45px; }
+.footer-bottom { text-align: center; padding-top: 25px; font-size: 0.85rem; }
+.footer-bottom strong { color: var(--umsu-green); }
